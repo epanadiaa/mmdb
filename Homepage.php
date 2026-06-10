@@ -208,7 +208,7 @@
                     <a href="SearchImageColor.php">Search By Image</a>
                 </div>
             </li>
-            <li><a href="#about">About</a></li>
+            <li><a href="About.php">About</a></li>
         </ul>
     </nav>
 </header>
@@ -221,7 +221,7 @@
 
     <div class="buttons">
         <a href="SearchColor.php" class="btn">Search Colour</a>
-        <a href="SearchImageColor.php" class="btn">Search colour by Image</a>
+        <a href="SaveNewColour.php" class="btn">Save New Colour</a>
         <a href="UploadImage.php" class="btn">Upload Image</a>
     </div>
 </section>

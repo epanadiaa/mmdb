@@ -104,6 +104,13 @@ textarea{
     border-radius:5px;
 }
 
+/* Made the color picker look slightly cleaner */
+input[type="color"] {
+    height: 45px;
+    padding: 5px;
+    cursor: pointer;
+}
+
 textarea{
     resize:vertical;
     height:100px;
@@ -187,10 +194,10 @@ placeholder="Example: Deep blue colour commonly found in oceans"></textarea>
 </div>
 
 <div class="form-group">
-<label>Colour Code (HEX)</label>
-<input type="text"
+<label>Choose a Colour Example</label>
+<input type="color"
 name="colour_code"
-placeholder="#0077BE">
+value="<?php echo isset($_POST['colour_code']) ? htmlspecialchars($_POST['colour_code']) : '#0077be'; ?>">
 </div>
 
 <button type="submit"
