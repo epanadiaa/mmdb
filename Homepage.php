@@ -204,7 +204,7 @@
                 <a href="#">Services ▼</a>
                 <div class="dropdown-content">
                     <a href="UploadImage.php">Upload Image</a>
-                    <a href="SearchColor.php">Search By Colour</a>
+                    <a href="SaveNewColour.php">Save New Colour</a>
                     <a href="SearchImageColor.php">Search By Image</a>
                 </div>
             </li>

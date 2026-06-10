@@ -124,7 +124,7 @@ if (isset($_POST['search'])) {
     <nav>
         <ul>
             <li><a href="Homepage.php">Home</a></li>
-            <li><a href="SearchImageColor.php">Search Image</a></li>
+            <li><a href="SaveNewColour.php">New Colour</a></li>
             <li><a href="UploadImage.php">Upload Image</a></li>
             <li><a href="About.php#about">About</a></li>
         </ul>

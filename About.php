@@ -76,7 +76,7 @@
         <ul>
             <li><a href="Homepage.php">Home</a></li>
             <li><a href="SearchColor.php">Search By Colour</a></li>
-            <li><a href="SearchImageColor.php">Search by Image</a></li>
+            <li><a href="SaveColour.php">New Colour</a></li>
             <li><a href="UploadImage.php">Upload Image</a></li>
         </ul>
     </nav>
